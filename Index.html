@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07110d">
+  <title>DLS ARENA</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #07110d;
+      color: white;
+    }
+
+    header {
+      padding: 22px;
+      background: #10251a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      color: #43ef88;
+      margin: 0;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      color: #43ef88;
+    }
+
+    .hero p { color: #c4d4ca; }
+
+    button {
+      background: #43ef88;
+      color: #07110d;
+      border: 0;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 8px;
+      cursor: pointer;
+    }
+
+    .features {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .feature {
+      background: #14291e;
+      padding: 22px 10px;
+      text-align: center;
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9aafa0;
+    }
+
+    @media(max-width: 400px) {
+      .hero h1 { font-size: 32px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>DLS ARENA ⚽</h2>
+    <span>WORLDWIDE</span>
+  </header>
+
+  <section class="hero">
+    <h1>WELCOME TO DLS ARENA</h1>
+    <p>Find opponents. Play matches. Become a champion.</p>
+
+    <button onclick="alert('Player registration coming soon!')">
+      JOIN THE ARENA
+    </button>
+  </section>
+
+  <h2 style="text-align:center">
+    EXPLORE DLS ARENA
+  </h2>
+
+  <section class="features">
+    <div class="feature">
+      ⚽
+      <h3>Find Players</h3>
+    </div>
+
+    <div class="feature">
+      🏆
+      <h3>Tournaments</h3>
+    </div>
+
+    <div class="feature">
+      🥇
+      <h3>Leaderboard</h3>
+    </div>
+
+    <div class="feature">
+      👤
+      <h3>Player Profile</h3>
+    </div>
+  </section>
+
+  <footer>
+    DLS ARENA © 2026
+    <br>
+    Built for football gaming fans worldwide.
+  </footer>
+
+</body>
+</html>
